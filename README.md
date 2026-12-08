@@ -1,0 +1,2 @@
+# Szakdolgozat-Konny_eredetu_extracellularis_vezikulak_sejtadheziora_gyakorolt_hatasanak_vizsgalata
+BSC magyar nyelvű szakdolgozat kiegészítő anyagai.
