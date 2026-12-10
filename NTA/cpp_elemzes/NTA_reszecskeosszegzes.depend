@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1796567879 source:c:\users\botond\onedrive - pázmány péter katolikus egyetem\documents\egyetem\kutatás\szakdolgozat\meres1_eles\nta_2026-11-06\nta_reszecskeosszegzes\main.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	<filesystem>
+	<map>
+	<vector>
+
